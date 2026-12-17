@@ -1,4 +1,4 @@
-# Psifos API Testing Client
+# Psifos API Client
 
 A command-line client for configuring and managing elections against a Psifos instance. The main entry point is [`api-client.py`](api-client.py).
 
